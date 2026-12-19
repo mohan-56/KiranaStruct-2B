@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+
+# Large binary weights & archives (hosted on Hugging Face & Kaggle)
+checkpoints/
+*.tgz
+*.tar.zst
+*.zip
+*.safetensors
+*.bin
+*.pt
+
+# Notebooks / IDE
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db

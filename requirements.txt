@@ -1,0 +1,9 @@
+adaption
+transformers>=5.0.0
+peft>=0.15.0
+accelerate
+bitsandbytes
+huggingface_hub
+matplotlib
+numpy
+torch
