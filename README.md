@@ -1,12 +1,16 @@
 # KiranaStruct-2B — Code-Mixed Indian Voice-to-Ledger AI Model
 
-Built for the **Adaptive Intelligence Challenge (Adaption Labs × HackCulture)**.
+Built for the **[Adaptive Intelligence Challenge (Adaption Labs × HackCulture)](https://hackculture.io/hackathons/adaptive-intelligence-challenge)**.
 
-**KiranaStruct-2B** is an open-weight **2B LoRA fine-tune (`44 MB`) of `Qwen/Qwen3.5-2B`** trained via **Adaption Labs AutoScientist**. It parses messy, real-world Indian retail shopkeeper voice transcripts in **Hinglish, Tenglish (Telugu + English), and Indian English** into strict, mathematically verified accounting JSON—handling vernacular Indian fractions (`paav`, `aadha`/`ara`, `pauna`/`muppavu`, `sava`, `dedh`/`okati nara`, `dhai`/`rendu nara`), partial UPI + `udhaar`/`appu` credit splits, repayments, returns, wholesale restocks, and missing-price ambiguity detection.
+**KiranaStruct-2B** is an open-weight **2B LoRA fine-tune (`44 MB`) of [`Qwen/Qwen3.5-2B`](https://huggingface.co/Qwen/Qwen3.5-2B)** trained via **[Adaption Labs AutoScientist](https://docs.adaptionlabs.ai)**. It parses messy, real-world Indian retail shopkeeper voice transcripts in **Hinglish, Tenglish (Telugu + English), and Indian English** into strict, mathematically verified accounting JSON—handling vernacular Indian fractions (`paav`, `aadha`/`ara`, `pauna`/`muppavu`, `sava`, `dedh`/`okati nara`, `dhai`/`rendu nara`), partial UPI + `udhaar`/`appu` credit splits, repayments, returns, wholesale restocks, and missing-price ambiguity detection.
 
-> **Open Weights:** Add your live Hugging Face & Kaggle links here after publishing:
-> - Hugging Face: `https://huggingface.co/<YOUR_HF_USERNAME>/KiranaStruct-2B`
-> - Kaggle: `https://www.kaggle.com/models/<YOUR_KAGGLE_USERNAME>/kiranastruct-2b`
+### Quick Links
+* **Hugging Face Open Weights:** [coding1701/KiranaStruct-2B](https://huggingface.co/coding1701/KiranaStruct-2B)
+* **Kaggle Open Weights & Eval Set:** [coding17/kiranastruct-2b](https://www.kaggle.com/models/coding17/kiranastruct-2b)
+* **Concepts & Interview Study Guide:** [docs/CONCEPTS_LEARNED.md](docs/CONCEPTS_LEARNED.md)
+* **Hugging Face Model Card:** [docs/MODEL_CARD.md](docs/MODEL_CARD.md)
+* **Hackathon & Social Submission Copy:** [docs/SUBMISSION_COPY.md](docs/SUBMISSION_COPY.md)
+* **Zero-Cost GPU Evaluation Notebook:** [notebooks/colab_eval_and_publish.ipynb](notebooks/colab_eval_and_publish.ipynb)
 
 ---
 
@@ -69,6 +73,7 @@ kiranastruct/
 │   ├── seed_train.jsonl                # 1,500 verified training examples
 │   └── eval_test.jsonl                 # 200 strictly held-out OOD test examples
 ├── docs/
+│   ├── CONCEPTS_LEARNED.md             # Fine-tuning, LoRA, OOD eval & interview study guide
 │   ├── MODEL_CARD.md                   # Hugging Face Model Card
 │   └── SUBMISSION_COPY.md              # HackCulture, Kaggle & LinkedIn submission copy
 ├── notebooks/

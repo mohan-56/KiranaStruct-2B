@@ -77,7 +77,7 @@ from transformers import AutoModelForImageTextToText, AutoTokenizer
 from peft import PeftModel
 
 BASE_MODEL = "Qwen/Qwen3.5-2B"
-ADAPTER_REPO = "YOUR_HF_USERNAME/KiranaStruct-2B"
+ADAPTER_REPO = "coding1701/KiranaStruct-2B"
 
 tokenizer = AutoTokenizer.from_pretrained(ADAPTER_REPO, trust_remote_code=True)
 base = AutoModelForImageTextToText.from_pretrained(
@@ -113,6 +113,8 @@ print(tokenizer.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_token
 ---
 
 ## Training Summary
+* **Hugging Face:** [coding1701/KiranaStruct-2B](https://huggingface.co/coding1701/KiranaStruct-2B)
+* **Kaggle:** [coding17/kiranastruct-2b](https://www.kaggle.com/models/coding17/kiranastruct-2b)
 * **Platform:** Adaption Labs (`AutoScientist`, `training_method="instruction"`)
 * **Base Model:** `Qwen/Qwen3.5-2B` (LoRA `r=16`, `lora_alpha=32`, 192 language-model projection tensors, ~44 MB adapter)
 * **Training Data:** 1,500 mathematically verified synthetic merchant ledger examples spanning Hinglish, Tenglish, and Indian English (disjoint from the 200-example OOD test set)

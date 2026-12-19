@@ -1,7 +1,5 @@
 # KiranaStruct-2B — Submission Copy (HackCulture, Kaggle & LinkedIn)
 
-Replace `YOUR_HF_LINK` and `YOUR_KAGGLE_LINK` once uploaded.
-
 ---
 
 ## 1. HackCulture Submission Write-Up
@@ -30,8 +28,8 @@ To eliminate memorization, the 200-example test set uses **100% disjoint custome
 * **Massive dispersion on hard edge cases:** `0.0% → 68.3%` on Indian fractions, `0.0% → 79.5%` on ambiguous/missing-price detection, and `1.5% → 35.8%` (**24×**) on Tenglish.
 
 ### Links
-* **Hugging Face Open Weights:** `YOUR_HF_LINK`
-* **Kaggle Open Weights & Eval Set:** `YOUR_KAGGLE_LINK`
+* **Hugging Face Open Weights:** https://huggingface.co/coding1701/KiranaStruct-2B
+* **Kaggle Open Weights & Eval Set:** https://www.kaggle.com/models/coding17/kiranastruct-2b
 
 ---
 
@@ -58,8 +56,8 @@ Using **@Adaption** (`AutoScientist`) for the **Adaptive Intelligence Challenge*
 - AutoScientist Internal Gain: **`+87.4%`**
 
 Open weights, eval benchmark, and reproducible code are live:
-🤗 Hugging Face: YOUR_HF_LINK
-📊 Kaggle: YOUR_KAGGLE_LINK
+🤗 Hugging Face: https://huggingface.co/coding1701/KiranaStruct-2B
+📊 Kaggle: https://www.kaggle.com/models/coding17/kiranastruct-2b
 
 *(Attach `results/benchmark_dispersion.png` + your AutoScientist 87.4% screenshot!)*
 
